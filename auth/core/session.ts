@@ -1,7 +1,7 @@
-import { userRoles } from "@/drizzle/schema"
 import { z } from "zod"
 import crypto from "crypto"
-import { redisClient } from "@/redis/redis"
+import { userRoles } from "../../drizzle/schema"
+import { redisClient } from "../../redis/redis"
 
 // Seven days in seconds
 const SESSION_EXPIRATION_SECONDS = 60 * 60 * 24 * 7
